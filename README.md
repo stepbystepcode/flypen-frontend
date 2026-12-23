@@ -3,19 +3,15 @@
 </p>
 <h2 align="center">Flypen Frontend</h2>
 <p align="center">
-  <a href="https://github.com/stepbystepcode/flypen-frontend/actions"><img src="https://github.com/stepbystepcode/flypen-frontend/actions/workflows/main.yml/badge.svg" alt="Build Status"></a>
   <a href="https://raw.githubusercontent.com/stepbystepcode/flypen-frontend/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="LICENSE"></a>
-  <a href="https://github.com/topics/cpp"><img src="https://img.shields.io/badge/language-Vue.js-41B883?logo=vue.js" alt="languange"></a>
+  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/language-Vue.js-41B883?logo=vue.js" alt="language"></a>
 </p>
 
-*Read this in other languages: [English](README.md), [简体中文](README.zh_Hans.md).*
+## Overview
 
-## Course Design
+This repository is the Vue 3, Quasar, and Pinia frontend for Flypen. It is a cross-platform client for Web, Android, Windows, Linux, and macOS.
 
-
-This is a cross-platform multi-end application built with Vue3 and Quasar framework. It supports Web, Android, Windows, Linux and MacOS.
-
-Backend Project for Flypen is [Here](https://github.com/stepbystepcode/flypen)
+The Flypen backend is at [https://github.com/stepbystepcode/flypen](https://github.com/stepbystepcode/flypen).
 
 ## Features
 - Cross-platform support (iOS platforms coming soon)
